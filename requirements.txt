@@ -9,7 +9,7 @@ ifaddr==0.2.0
 protobuf==7.36.2
 pydantic==2.14.4
 pydantic-extra-types==2.11.1
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 pydantic_core==2.50.5
 python-dotenv==1.2.4
 truststore==0.10.5
